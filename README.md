@@ -1,82 +1,35 @@
+![Hardik Kundal, software engineer focused on applied AI and machine learning](./profile-banner.png)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/EasyIce667/EasyIce667/output/snake.svg" alt="Snake animation" />
-</p>
+I build Python apps for **document Q&A, audio classification, and multilingual NLP**. I’m currently exploring how to evaluate retrieval and make generated answers easier to trace back to their sources.
 
-<!-- Banner: Professional gradient, shadow, and wider header for developer polish -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1da1f2,100:6366f1&height=175&section=header&text=Hardik%20Kundal%20%E2%80%94%20Software%20Engineer%20%7C%20AI%2FML%20&fontColor=ffffff&fontSize=34&animation=fadeIn&fontAlign=50" alt="Header" style="box-shadow:0 8px 24px rgba(0,0,0,0.14);" />
-</p>
+[Projects](#featured-projects) · [Tech stack](#tech-stack) · [LinkedIn](https://www.linkedin.com/in/hardik-kundal-b72067190/) · [Email](mailto:hkundal.be22@gmail.com)
 
-<!-- Typing animation: Dev-focused, accent color, professional font -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2000&pause=700&color=1DA1F2&center=true&vCenter=true&width=900&lines=Building+real-world+AI%2FML+%26+RAG+systems.;Streamlit+%7C+Gradio+%7C+LangChain+prototyping.;Code+quality.+Docs.+User+focus." alt="Typing SVG" />
-  </a>
-</p>
+## Featured projects
 
-<!-- Contact + metrics: Interactive badge block, dev style with LinkedIn, Email, Views -->
-<p align="center">
-  <a href="mailto:hkundal.be22@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-hkundal.be22%40gmail.com-228be6?logo=gmail&logoColor=white&style=for-the-badge" alt="Email Badge">
-  </a>
-  <a href="https://komarev.com/ghpvc/?username=EasyIce667&style=for-the-badge&color=42c7ff">
-    <img src="https://komarev.com/ghpvc/?username=EasyIce667&style=for-the-badge&color=42c7ff" alt="Profile views" />
-  </a>
-  <a href="https://www.linkedin.com/in/hardik-kundal-b72067190/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Hardik%20Kundal-0A66C2?logo=linkedin&style=for-the-badge" alt="LinkedIn Badge">
-  </a>
-</p>
+### [Document Q&A with RAG](https://github.com/EasyIce667/medical_chatbot)
 
----
+A Streamlit prototype that retrieves passages from medical PDFs with FAISS and shows the source excerpts alongside each generated answer.
 
-## Hi, I’m Hardik
-I'm a Software Engineer focused on **Applied AI/ML**, **LLM apps (RAG, LangChain/LangGraph)**, and rapid, production-grade prototyping with **Streamlit/Gradio**. I care about **reliability**, **readable code**, and **clean UX**.
+`Python` `LangChain` `FAISS` `Streamlit`
 
--  Current interests: **RAG evaluation**, **prompt+systematic fine-tuning**, **LLM tooling**
--  Comfortable on **Azure** (ML, basic DevOps pipelines)
--  I do: **design → data → model → deploy → docs**
+### [Audio Emotion Recognition](https://github.com/EasyIce667/Emotion_detection)
 
----
+A RAVDESS-based classification project with a Streamlit interface for audio uploads and waveform and spectrogram visualizations.
 
-## Tech I used
-**Languages:** Python · C/C++ · JavaScript · SQL · R  
-**AI/ML:** PyTorch · TensorFlow · Hugging Face · LangChain · LangGraph · FAISS · Pinecone  
-**Data:** NumPy · Pandas · OpenCV  
-**Apps:** Streamlit · Gradio  
-**DB/Tools:** MySQL · VS Code · Jupyter/Colab · PyCharm · XAMPP  
-**Other:** Prompt engineering · RAG · LLM eval & benchmarking
+`TensorFlow` `librosa` `Streamlit`
 
-<!-- Modern developer badge block with visual spacing and organization -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?logo=huggingface&logoColor=black&style=flat-square" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=chainlink&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/FAISS-0A0A0A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pinecone-0b3bff?style=flat-square" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Gradio-00A67E?style=flat-square" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square" />
-</p>
+### [Hindi News Summarization](https://github.com/EasyIce667/Indian-News-Summarization)
 
----
+Fine-tuned IndicBARTSS to generate short Hindi news summaries, with an interactive Gradio interface.
 
-## 🎓 Education
-**Thapar Institute of Engineering and Technology** — B.E. Computer Science (*Sept 2022 – June 2026*)  
+`IndicBARTSS` `Hugging Face` `Gradio`
 
----
+[View all repositories →](https://github.com/EasyIce667?tab=repositories)
 
+## Tech stack
 
-## Coursework
-ML · NLP · Deep Learning · Generative AI · Operating Systems · DBMS · Data Structures
+- **Languages** · Python, SQL, JavaScript, C/C++
+- **AI and retrieval** · PyTorch, TensorFlow, Hugging Face, LangChain, LangGraph, FAISS
+- **Data and apps** · Pandas, NumPy, Streamlit, Gradio
 
----
-
-
-
-
-
-
-
+**Education** · B.E. in Computer Science, Thapar Institute of Engineering and Technology
