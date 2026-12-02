@@ -2,7 +2,7 @@
 
 I build Python apps for **document Q&A, audio classification, and multilingual NLP**. I’m currently exploring how to evaluate retrieval and make generated answers easier to trace back to their sources.
 
-[Projects](#featured-projects) · [Tech stack](#tech-stack) · [LinkedIn](https://www.linkedin.com/in/hardik-kundal-b72067190/) · [Email](mailto:hkundal.be22@gmail.com)
+[Projects](#featured-projects) · [Tech stack](#tech-stack) · [Arcade](#signal-snake) · [Activity](#contribution-activity) · [LinkedIn](https://www.linkedin.com/in/hardik-kundal-b72067190/) · [Email](mailto:hkundal.be22@gmail.com)
 
 ## Featured projects
 
@@ -33,3 +33,13 @@ Fine-tuned IndicBARTSS to generate short Hindi news summaries, with an interacti
 - **Data and apps** · Pandas, NumPy, Streamlit, Gradio
 
 **Education** · B.E. in Computer Science, Thapar Institute of Engineering and Technology
+
+## Signal Snake
+
+[![Signal Snake browser arcade. Play Classic or Glitch mode.](./arcade-card.png)](https://easyice667.github.io/EasyIce667/)
+
+[Play Signal Snake →](https://easyice667.github.io/EasyIce667/) · Keyboard and touch controls · High scores saved on your device
+
+## Contribution activity
+
+![An animated snake moves across my GitHub contribution grid](https://raw.githubusercontent.com/EasyIce667/EasyIce667/output/snake.svg)
